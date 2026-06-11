@@ -1,0 +1,20 @@
+# Data manipulation and analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine Learning & Preprocessing
+scikit-learn
+
+# Deep Learning Framework
+tensorflow
+
+# Web Application Deployment
+streamlit
+
+# Jupyter Notebook Execution
+jupyter
+ipykernel
